@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Build files
+/bin/
+/obj/
+/x64/
+/Debug/
+/Release/
+
+# Temporary files
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.log
+*.tmp
